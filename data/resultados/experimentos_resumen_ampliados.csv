@@ -1,0 +1,11 @@
+escenario,algoritmo,repeticiones,servicios_restaurados_media,servicios_restaurados_desviacion,servicios_restaurados_minimo,servicios_restaurados_maximo,capacidad_recuperada_mbps_media,capacidad_recuperada_mbps_desviacion,capacidad_recuperada_mbps_minimo,capacidad_recuperada_mbps_maximo,porcentaje_restaurado_media,porcentaje_restaurado_desviacion,porcentaje_restaurado_minimo,porcentaje_restaurado_maximo,tiempo_segundos_media,tiempo_segundos_desviacion,tiempo_segundos_minimo,tiempo_segundos_maximo,valor_objetivo_medio,valor_objetivo_desviacion
+E1,LINEA_BASE,30,6.0,0.0,6.0,6.0,225.0,0.0,225.0,225.0,75.0,0.0,75.0,75.0,0.00081,0.000184,0.000652,0.001265,,
+E1,VNS,30,6.9,0.305129,6.0,7.0,281.0,12.205143,245.0,285.0,86.25,3.814107,75.0,87.5,0.848154,0.066713,0.749555,1.059535,506.0,12.205143
+E2,LINEA_BASE,30,6.0,0.0,6.0,6.0,225.0,0.0,225.0,225.0,75.0,0.0,75.0,75.0,0.000767,0.000194,0.000633,0.001394,,
+E2,VNS,30,6.933333,0.253708,6.0,7.0,282.333333,10.148325,245.0,285.0,86.666667,3.171352,75.0,87.5,0.486792,0.046271,0.421887,0.62322,507.333333,10.148325
+E3,LINEA_BASE,30,3.0,0.0,3.0,3.0,105.0,0.0,105.0,105.0,37.5,0.0,37.5,37.5,0.000762,0.000154,0.00065,0.001207,,
+E3,VNS,30,4.566667,0.504007,4.0,5.0,169.5,14.102458,150.0,180.0,57.083333,6.300087,50.0,62.5,0.725163,0.063735,0.557847,0.802741,361.5,14.212064
+E4,LINEA_BASE,30,5.0,0.0,5.0,5.0,190.0,0.0,190.0,190.0,62.5,0.0,62.5,62.5,0.000797,0.000328,0.000635,0.002361,,
+E4,VNS,30,5.0,0.0,5.0,5.0,200.0,0.0,200.0,200.0,62.5,0.0,62.5,62.5,0.616243,0.030719,0.570073,0.686042,475.0,0.0
+E5,LINEA_BASE,30,4.0,0.0,4.0,4.0,150.0,0.0,150.0,150.0,50.0,0.0,50.0,50.0,0.000815,0.000206,0.000656,0.001517,,
+E5,VNS,30,5.0,0.0,5.0,5.0,185.666667,1.72873,185.0,190.0,62.5,0.0,62.5,62.5,0.760592,0.070228,0.65297,0.937666,410.666667,1.72873

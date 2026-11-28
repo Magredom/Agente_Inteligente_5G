@@ -1,0 +1,6 @@
+escenario,nombre,servicios_restaurados,servicios_rechazados,porcentaje_restaurado,capacidad_recuperada_mbps,tiempo_segundos
+E1,Fallo individual,6,2,75.0,225,0.002221300033852458
+E2,Fallo correlacionado,6,2,75.0,225,0.0012570000253617764
+E3,Fallo y capacidad reducida,3,5,37.5,105,0.0016135999467223883
+E4,Fallos simultáneos,5,3,62.5,190,0.0018776000943034887
+E5,Congestión y fallo,4,4,50.0,150,0.0024999999441206455

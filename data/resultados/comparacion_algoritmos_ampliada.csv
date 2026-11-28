@@ -1,0 +1,6 @@
+escenario,nombre,servicios_restaurados_base,servicios_rechazados_base,porcentaje_restaurado_base,capacidad_recuperada_mbps_base,tiempo_segundos_base,servicios_restaurados_vns,servicios_rechazados_vns,porcentaje_restaurado_vns,capacidad_recuperada_mbps_vns,valor_objetivo,tiempo_segundos_vns,diferencia_servicios,diferencia_capacidad_mbps
+E1,Fallo individual,6,2,75.0,225,0.002221300033852458,6,2,75.0,225,450,0.048542700009420514,0,0
+E2,Fallo correlacionado,6,2,75.0,225,0.0012570000253617764,6,2,75.0,225,450,0.032511500059626997,0,0
+E3,Fallo y capacidad reducida,3,5,37.5,105,0.0016135999467223883,5,3,62.5,180,360,0.07520029996521771,2,75
+E4,Fallos simultáneos,5,3,62.5,190,0.0018776000943034887,5,3,62.5,190,420,0.053557900013402104,0,0
+E5,Congestión y fallo,4,4,50.0,150,0.0024999999441206455,4,4,50.0,150,375,0.04694349993951619,0,0
